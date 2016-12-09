@@ -4,6 +4,8 @@
 Original gameplay can be found [here](https://www.youtube.com/watch?v=a0bctXFnw-Y).
 
 ## Tech Stuff
+* Project is compatible with Android Studio 2.2.3.
+* ***Graphics are ripped! Clone this at your own risk!***
 * I have used LibGdx for the game's framework.
 * Code is 100% mine.
 * I didn't use Actors or Groups. This is vanilla LibGdx.
